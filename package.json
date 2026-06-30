@@ -1,0 +1,14 @@
+{
+  "name": "sylcloud-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "sylCloud AIoT Platform Website — SYL Technologies Pvt Ltd",
+  "scripts": {
+    "start": "node server.js",
+    "audit": "node scripts/audit.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "UNLICENSED"
+}

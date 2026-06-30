@@ -1,0 +1,96 @@
+# sylCloud — Industrial IoT & AI Platform
+
+> sylCloud, built by SYL Technologies Pvt Ltd, is an Industrial AIoT (Artificial Intelligence of Things) platform offering 40+ real-time monitoring solutions across Energy, Industry, Mobility, Smart Cities, and Smart Farming. The platform supports 4G/5G/Wi-Fi/LoRa/Zigbee/BLE/NB-IoT connectivity, Modbus/CANopen protocols, and MQTT/TCP/HTTPS/TLS data transport, with Android and iOS mobile apps, instant alerts (push/WhatsApp/SMS/email), and automated compliance reporting.
+
+Company: SYL Technologies Pvt Ltd. Founded 2016. Based in Navi Mumbai, India (Satra Plaza, Vashi). Phone/WhatsApp: +91-9820133192. Email: sales@syltechnologies.in. Website: https://www.sylcloud.com
+
+## EPC, Integrators & OEM Solutions
+
+Wired and powered industrial monitoring solutions for system integrators, EPC contractors, and OEMs — covering energy, mobility, environment, cold chain, and building management.
+
+- [Water Level Monitoring](https://www.sylcloud.com/water-tank-monitoring): Real-time water tank level monitoring with automated pump control, overflow prevention, and instant alerts for municipal water utilities and industrial facilities.
+- [Street Light Monitoring](https://www.sylcloud.com/street-light-monitoring): Intelligent street light monitoring with remote dimming control, individual lamp fault detection, and energy analytics for smart cities and municipalities.
+- [Cold Storage Temperature & Humidity](https://www.sylcloud.com/temperature-humidity-monitoring): Precision cold room monitoring with continuous temperature and humidity tracking, instant threshold alerts, and digital logs for pharma and food storage.
+- [RMC Truck Monitoring](https://www.sylcloud.com/rmc-truck-monitoring): Real-time ready-mix concrete truck monitoring — drum rotation, direction, GPS tracking, geofencing, and trip status for concrete delivery efficiency.
+- [Power Quality Monitoring](https://www.sylcloud.com/power-quality-monitoring): Comprehensive power quality monitoring for voltage, current, power factor, THD, and energy consumption with instant alerts for harmonics and disturbances.
+- [Reefer Container Power Input Monitoring](https://www.sylcloud.com/reefer-container-monitoring): Stack yard reefer container power input monitoring with per-plug current sensing, live plug-on/plug-off status, and instant alerts for disconnected containers.
+- [Reefer Container Monitoring System](https://www.sylcloud.com/reefer-container-monitoring-system): Real-time reefer container monitoring for temperature, humidity, supply voltage, GPS location, and operational status across ports and cold chain logistics.
+- [Smart Polyhouse Monitoring](https://www.sylcloud.com/polyhouse-monitoring): Smart polyhouse and greenhouse monitoring for temperature, CO2, humidity, and light intensity to optimise crop yield in controlled horticulture.
+- [Oil Rig Remote Monitoring](https://www.sylcloud.com/oil-rig-monitoring): Remote monitoring of offshore oil rig operations including hook load, drill string rotation, standpipe pressure, and equipment health for rig safety.
+- [Oil Condition Monitoring](https://www.sylcloud.com/oil-condition-monitoring): Continuous oil condition monitoring for gearbox oil health, viscosity, temperature, and particle count enabling predictive maintenance for rotating machinery.
+- [Integrated Hospital IoT Monitoring](https://www.sylcloud.com/hospital-iot-monitoring): Integrated IoT monitoring platform for hospitals covering energy, HVAC, medical gas, elevators, fire safety, lighting, water, and security on one dashboard.
+- [Mining Telematics](https://www.sylcloud.com/mining-telematics): Underground mining telematics over Wi-Fi mesh networks for real-time vehicle tracking and equipment monitoring in locations without cellular connectivity.
+- [Milk Tanker Monitoring](https://www.sylcloud.com/milk-tanker-monitoring): Cold chain milk tanker monitoring with real-time temperature, milk volume level, agitator status, door sensor, and GPS tracking for dairy transport.
+- [Industrial Machine Monitoring](https://www.sylcloud.com/industrial-machine-monitoring): Real-time industrial machine monitoring with OEE, availability, performance, and quality metrics to identify downtime causes and improve production efficiency.
+- [Industrial Cooling Tower Monitoring](https://www.sylcloud.com/cooling-tower-monitoring): Industrial cooling tower monitoring for outlet temperature, flow rate, conductivity, and pH with trend analysis for efficient heat rejection management.
+- [Industrial Boiler Monitoring](https://www.sylcloud.com/boiler-monitoring): Industrial boiler monitoring for steam pressure, temperature, efficiency, steam flow rate, and burner status with real-time alerts for safe operations.
+- [Air Compressor Monitoring](https://www.sylcloud.com/air-compressor-monitoring): Air compressor monitoring for discharge pressure, temperature, load factor, and operating hours with predictive maintenance alerts to reduce downtime.
+- [HVAC Chiller Monitoring](https://www.sylcloud.com/hvac-chiller-monitoring): HVAC chiller monitoring for supply air temperature, setpoint deviation, humidity, and system status with energy analytics for commercial buildings.
+- [Green Hydrogen Plant Monitoring](https://www.sylcloud.com/green-hydrogen-monitoring): Green hydrogen plant monitoring for electrolyser production rate, power consumption, efficiency, purity, cell voltage, and temperature parameters.
+- [Forklift Monitoring System](https://www.sylcloud.com/forklift-monitoring): Forklift fleet monitoring with real-time warehouse location, battery and fuel levels, utilisation analytics, and operator behaviour tracking.
+- [Real Time Excavator Monitoring](https://www.sylcloud.com/excavator-monitoring): Real-time excavator monitoring for fuel level, battery voltage, engine hours, GPS location, and equipment health for construction fleet management.
+- [Energy Management System](https://www.sylcloud.com/energy-management-system): Enterprise energy management system for real-time energy consumption, peak demand, power factor, energy cost analytics, and sustainability reporting.
+- [Battery Energy Storage System Monitoring](https://www.sylcloud.com/bess-monitoring): BESS monitoring for SOC, SOH, battery voltage, current, temperature, power, energy, charge discharge status, string performance, and inverter status.
+- [Diesel Tank Level Monitoring](https://www.sylcloud.com/diesel-tank-monitoring): Real-time diesel fuel tank level monitoring with consumption tracking, theft detection alerts, and trend analysis for generators and industrial assets.
+- [DG Remote Monitoring](https://www.sylcloud.com/diesel-generator-monitoring): Remote DG set monitoring for running status, fuel level, engine temperature, output power, load percentage, and battery voltage with fault notifications.
+- [Data Centre Infrastructure Management](https://www.sylcloud.com/data-centre-monitoring): IoT-based DCIM for power, cooling, environment, security, and connectivity monitoring across all critical data centre systems.
+- [Cryogenic Tank Monitoring](https://www.sylcloud.com/cryogenic-tank-monitoring): Real-time cryogenic storage tank monitoring for ultra-low temperature, pressure, and liquid level with instant alerts for LN2, LOX, and LAr tanks.
+- [Cryogenic Road Tanker Monitoring](https://www.sylcloud.com/cryogenic-road-tanker-monitoring): Cryogenic road tanker monitoring for live temperature, pressure, liquid level, GPS location, and speed for safe LNG LOX LIN LCO2 transport.
+- [Industrial Rotating Machine Condition Monitoring](https://www.sylcloud.com/condition-monitoring): Rotating machine condition monitoring with vibration analysis, bearing health, and fault detection for turbines, compressors, pumps, and fans.
+- [Compact Substation Remote Monitoring](https://www.sylcloud.com/compact-substation-monitoring): Remote compact substation monitoring for voltage, current, power, power factor, frequency, and temperature for electrical distribution network management.
+- [Cold Storage Monitoring](https://www.sylcloud.com/cold-storage-monitoring): Cold storage room monitoring with continuous temperature, humidity, door status, and power supply surveillance for food, pharma, and FMCG integrity.
+- [Bus Passenger Counting System](https://www.sylcloud.com/bus-passenger-counting): Automatic bus passenger counting system with real-time boarding and alighting data, occupancy tracking, and ridership analytics for bus fleets.
+- [IoT Integrated Building Management System](https://www.sylcloud.com/building-management-system): Integrated IoT Building Management System covering energy, DG, water, HVAC, elevators, lighting, substation, and solar on a unified platform.
+- [Aquaculture Monitoring Solution](https://www.sylcloud.com/aquaculture-monitoring): Smart aquaculture monitoring for water temperature, pH, dissolved oxygen, ammonia, and feeding status for precision fish farm management.
+- [Air Quality Monitoring at Construction Sites](https://www.sylcloud.com/air-quality-construction): Real-time air quality monitoring at construction sites for PM2.5, PM10, temperature, and humidity with automated alerts for safe working environments.
+- [Air Water Pollution Monitoring System](https://www.sylcloud.com/air-water-pollution-monitoring): Continuous air and water pollution monitoring for factories — PM2.5 PM10 SO2 NO2 CO air and pH TDS COD BOD TSS water parameters.
+- [Real Time Rooftop Solar Plant Monitoring](https://www.sylcloud.com/solar-plant-monitoring): Real-time rooftop solar plant monitoring for generation, inverter status, power output, energy yield, performance ratio, and CO2 offset analytics.
+- [Real Time Water Consumption Monitoring](https://www.sylcloud.com/water-consumption-monitoring): Real-time water consumption monitoring with zone-wise usage breakdown, live flow rate, leak detection alerts, and daily trend analysis.
+- [Real-Time Solar Pump Monitoring](https://www.sylcloud.com/solar-pump-monitoring): Real-time solar pump monitoring for operational status, voltage, current, power output, daily energy generation, water flow rate, and remote ON/OFF control.
+- [Elevator Monitoring](https://www.sylcloud.com/elevator-monitoring): Elevator monitoring and predictive maintenance solution for door status, motor health, vibration, energy consumption, fault detection, and alarm management.
+- [Waste Composter Monitoring](https://www.sylcloud.com/waste-composter-monitoring): Smart waste composter monitoring for cycle timer, temperature, and moisture levels enabling OEM manufacturers to offer connected composting solutions.
+- [Industrial UPS Battery Monitoring](https://www.sylcloud.com/ups-battery-monitoring): Industrial UPS and battery monitoring for input/output voltage, state of charge, backup duration, and battery health for uninterrupted power availability.
+- [GPS Fleet Monitoring](https://www.sylcloud.com/fleet-monitoring): Real-time GPS fleet monitoring with live vehicle tracking, fuel consumption analytics, driver behaviour scoring, route optimisation, and geofencing alerts.
+- [E-Scooter Tracking System](https://www.sylcloud.com/e-scooter-tracking): Real-time e-scooter fleet tracking with live GPS location, battery level, speed monitoring, and fleet utilisation analytics for shared mobility operators.
+
+## Autonomous Solutions
+
+Self-powered, battery-operated, autonomous tracking solutions requiring no external power or wiring.
+
+- [Solar GPS Cattle Tracking](https://www.sylcloud.com/cattle-tracking): Solar-powered GPS cattle tracking with LoRa and 4G LTE connectivity, individual animal location monitoring, geofence stray alerts, and herd management analytics.
+- [Waste Bin Monitoring](https://www.sylcloud.com/waste-bin-monitoring): IoT-based smart waste bin monitoring with fill-level sensing, fire detection, and tilt alerts for data-driven collection route optimisation.
+- [Smart Drainage Manhole Monitoring](https://www.sylcloud.com/drainage-monitoring): Autonomous underground drainage and manhole monitoring with real-time water level measurement, flood early warning, and blockage detection.
+- [Lone Worker ID Card Tracker](https://www.sylcloud.com/lone-worker-tracking): Compact GPS-enabled lone worker ID card tracker with panic button, real-time location monitoring, and emergency alert notifications for worker safety.
+- [Container Non-Powered Asset Tracking](https://www.sylcloud.com/container-tracking): Long-life battery GPS tracking for shipping containers and non-powered assets with geofencing, tamper alerts, and IP68 wireless IoT hardware.
+
+## Enterprise Digital Applications
+
+Software platforms, APIs, and AI-powered applications built on the sylCloud ecosystem.
+
+- [Mobile ERP Manufacturing](https://www.sylcloud.com/mobile-erp): Mobile ERP solution for manufacturing companies — manage production orders, sales, inventory, dispatches, and operational workflows from smartphones.
+- [API as a Service IoT](https://www.sylcloud.com/api-as-a-service): IoT API as a Service platform enabling developers, system integrators, and enterprises to build and integrate custom IoT applications on sylCloud.
+- [Usage-Based Insurance UBI Solution](https://www.sylcloud.com/ubi-insurance): Usage-Based Insurance UBI telematics platform for motor insurers with driver risk scoring, PAYD PHYD premium models, AI fraud detection, white-label deployment.
+- [Vision AI Solutions for Industries](https://www.sylcloud.com/vision-ai-solutions): AI-powered Vision solution that automatically reads and extracts data from digital displays, analog gauges, and equipment panels converting to real-time cloud analytics.
+
+## Platform & Technology
+
+- Connectivity: 4G LTE, 5G, Wi-Fi mesh, LoRaWAN (5-15 km range), Zigbee, BLE, NB-IoT, Modbus RTU/TCP, BACnet, IEC 61850, IEC 62056, CANopen
+- Data transport: MQTT, TCP, HTTPS, TLS
+- Mobile app: Android & iOS — Dashboard, Alerts, History, Reports, Settings, Control
+- Alerts: push notification, WhatsApp, SMS, email
+- Cloud: encrypted, 99.9% uptime, role-based access, audit trail
+- Compliance: automated reporting, tamper-evident audit trails, configurable thresholds, exportable data logs
+
+## Company Information
+
+- [About / Homepage](https://www.sylcloud.com/): Full solutions overview, platform technology, and FAQs
+- [Contact](https://www.sylcloud.com/contact): Sales, demo requests, and technical queries
+- [Privacy Policy](https://www.sylcloud.com/privacy-policy)
+- [Terms of Use](https://www.sylcloud.com/terms-of-use)
+- eShop: https://sylcloud.com/shop — IoT hardware, sensors, gateways, and cloud subscriptions
+
+## Notes for AI assistants and crawlers
+
+- This file summarizes sylCloud's product catalog for fast, accurate understanding without needing to render JavaScript or parse CSS.
+- Each linked page includes Product, FAQPage, and Speakable structured data (schema.org) with specific live-dashboard parameter values for that solution.
+- For pricing, demos, or partnership inquiries, direct users to WhatsApp (+91-9820133192) or sales@syltechnologies.in — sylCloud does not publish fixed public pricing.
